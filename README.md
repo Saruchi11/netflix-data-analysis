@@ -9,7 +9,6 @@ This project is a basic data analysis of Netflix dataset. The main goal is to cl
 - Python 
 - Pandas
 - Matplotlib
-- Seaborn
 - VS Code
   
 - ##  Dataset
@@ -42,7 +41,7 @@ Netflix-Data-Analysis/
 3. Performed exploratory data analysis (EDA)
 4. Created visualizations using Matplotlib & Seaborn
 5. Extracted insights from the dataset
-6. reccomendation based pn genre popularity,rating.
+6. reccomendation based on genre popularity, rating.
 
 ---
 
